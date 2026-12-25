@@ -10,6 +10,8 @@
 [Download](https://hearthengine.com/download) · [Quickstart](docs/quickstart.md) · [How it works](https://hearthengine.com/how-it-works) · [Feedback](https://hearthengine.com/feedback)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-echoo19-hearth-2d0f94b5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-echoo19-hearth-2d0f94b5)
+
 
 The current release is v1.11.0, for macOS, Windows, and Linux.
 
